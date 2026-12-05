@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e714397bdc5d1544eb03914bceaa851a, type: 3}
+  m_Name: LevelCatalog
+  m_EditorClassIdentifier: 
+  _mainGameSceneName: MainGame
+  _mainMenuSceneName: MainMenu
+  _levels:
+  - _displayName: Level 1
+    _displayInstructions: 
+    _mechanicName: Base Movement
+    _previewSprite: {fileID: -1420713878, guid: df6e7f3cad6e5524b98950fe39db7b1a, type: 3}
+    _lockedPreviewSprite: {fileID: 0}
+    _levelPrefab: {fileID: 6911639712952430383, guid: f6ec25a5cacf2fd4d9a8905ecfeadd6d, type: 3}
+    _unlockedAbilities: 
+  - _displayName: Level 2
+    _displayInstructions: Press Space again in mid-air to double jump
+    _mechanicName: Double Jump
+    _previewSprite: {fileID: 799766147, guid: f00c64b6172c9b04da2c63d8f38c7fba, type: 3}
+    _lockedPreviewSprite: {fileID: -1218806150, guid: 1bb1aa02219d504428592d2e1a74f5ae, type: 3}
+    _levelPrefab: {fileID: 9001945311560430233, guid: 88f29041adad5ab4899d8199ee0b9793, type: 3}
+    _unlockedAbilities: 00000000
+  - _displayName: Level 3
+    _displayInstructions: Press E in mid-air to hover briefly
+    _mechanicName: Hover
+    _previewSprite: {fileID: -980272480, guid: 94401d1ff310d1649bb2f0088830aa10, type: 3}
+    _lockedPreviewSprite: {fileID: -981304454, guid: a8cd1866a25fc0e49acf3fd171e95485, type: 3}
+    _levelPrefab: {fileID: 4458104019469828737, guid: bbf49b41beaebcd44931d220bd3990de, type: 3}
+    _unlockedAbilities: 0000000002000000
+  - _displayName: Level 4
+    _displayInstructions: Jump, then press Q in mid-air to dash
+    _mechanicName: Air Dash
+    _previewSprite: {fileID: 1928613849, guid: 3f34b2186e4c75242a0210ce427a908f, type: 3}
+    _lockedPreviewSprite: {fileID: 231062920, guid: 1c07c04f298597e41873ad43df6a47af, type: 3}
+    _levelPrefab: {fileID: 2190094380275370893, guid: 29cd3311cae20594b9b9b030375d1021, type: 3}
+    _unlockedAbilities: 000000000200000001000000
+  - _displayName: Level 5
+    _displayInstructions: Hold RMB to aim, release on green. Press Esc to cancel
+    _mechanicName: Teleport
+    _previewSprite: {fileID: 782850400, guid: df0e72c975026a14bbdf1293b4b0ab87, type: 3}
+    _lockedPreviewSprite: {fileID: 1767203396, guid: eeaf186f358fea04cae1a628c7395fa7, type: 3}
+    _levelPrefab: {fileID: 6109733478612864324, guid: 1013f3f6ae5017c4b8c4ef33e08d0f34, type: 3}
+    _unlockedAbilities: 00000000010000000200000003000000

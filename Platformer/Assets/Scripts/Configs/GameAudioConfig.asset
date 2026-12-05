@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fd73349d6afc154696df425378fadcb, type: 3}
+  m_Name: GameAudioConfig
+  m_EditorClassIdentifier: 
+  _clips:
+  - _id: 0
+    _clip: {fileID: 8300000, guid: 3b3eb0250b0d7b74abb9d3d405b43301, type: 3}
+    _volume: 1
+  - _id: 1
+    _clip: {fileID: 8300000, guid: c05140f5b855bf44db2fe58471c55e08, type: 3}
+    _volume: 1
+  - _id: 2
+    _clip: {fileID: 8300000, guid: 311197a64ee10574887fdb0fcf42cfd0, type: 3}
+    _volume: 1
+  - _id: 10
+    _clip: {fileID: 8300000, guid: 1a84331e1b65af74aa70a914bd56a895, type: 3}
+    _volume: 1
+  - _id: 11
+    _clip: {fileID: 8300000, guid: 9aa28a9403842cb428251ea27838b6a5, type: 3}
+    _volume: 1
+  - _id: 12
+    _clip: {fileID: 8300000, guid: 5072676a31fbc3b4b9fc763f1d6ece12, type: 3}
+    _volume: 1
+  - _id: 13
+    _clip: {fileID: 8300000, guid: d1f36135e26aed94fac372ce9051943d, type: 3}
+    _volume: 1
+  - _id: 14
+    _clip: {fileID: 8300000, guid: c1ccedbefbd3de94e9751e100b1d8268, type: 3}
+    _volume: 1
+  - _id: 20
+    _clip: {fileID: 8300000, guid: b817c68c839dbd54fa671db3f2f5e3c6, type: 3}
+    _volume: 1
+  - _id: 21
+    _clip: {fileID: 8300000, guid: 1e3929e34ef528043be26fd0adaf2ee7, type: 3}
+    _volume: 1
